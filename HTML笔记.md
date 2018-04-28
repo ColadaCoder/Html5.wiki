@@ -33,9 +33,8 @@
 [下载json](http://www.json.org/)
 
 ### 9.5历史管理
-1. onhashchange  ：
-* 改变hash值来管理
-1. history  ：
+1. onhashchange  ：* 改变hash值来管理
+1.  history  ：
 * 历史管理
 * 服务器下运行
 * pushState :  三个参数 ：数据  标题(都没实现)  地址(可选)
